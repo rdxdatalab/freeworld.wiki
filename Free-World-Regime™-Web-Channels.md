@@ -1,5 +1,3 @@
-# Free World Regime™ Web Channels
-
 ### Current Publications
 [Human Industries Worldwide](https://sites.google.com/site/humanindustries1)
 
