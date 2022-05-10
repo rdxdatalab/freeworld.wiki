@@ -1,5 +1,3 @@
-# ByProducts Economy (+BP Money)
-
 ### Online
 
 [ByProducts Economy (+BP Money) Website](sites.google.com/site/byproductseconomy)
