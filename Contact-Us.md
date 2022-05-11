@@ -2,9 +2,13 @@ The Secretariat
 Free World Regime
 
 Also trading as,
+
 Human Industries Worldwide
+
 ByProducts Economy (+BP Money)
+
 Popular Sovereignty (POPSOV)
+
 Writ of International Territories (WIT)
 
 PO Box 7837 Cloisters Square
