@@ -1,8 +1,8 @@
 ### Online
 
-[ByProducts Economy (+BP Money) Website](sites.google.com/site/byproductseconomy)
+[ByProducts Economy (+BP Money) Website](https://sites.google.com/site/byproductseconomy)
 
-[ByProducts Money (BPM) Digital Coin](sites.google.com/view/bpmcoin) 
+[ByProducts Money (BPM) Digital Coin](https://sites.google.com/view/bpmcoin) 
 
 [BPM Digital Coin Store](https://dappbuilder.org/bsc/tokensale2/tokensale.html?id=0x893bAD64c922435f422B8bb1C1E0CBDEe5dc5c39&net=56) 
 
